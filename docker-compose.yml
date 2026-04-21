@@ -1,0 +1,13 @@
+services:
+  license-service:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - NODE_ENV=production
+      - GLOBAL_LICENSE_ENABLED=true
+      - REVOKED_LICENSES=
+    volumes:
+      - ./data:/app/data
+    restart: always

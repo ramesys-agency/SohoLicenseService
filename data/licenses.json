@@ -1,0 +1,18 @@
+[
+  {
+    "key": "SOHO-PRO-2024-XXXX",
+    "owner": "Test User",
+    "type": "professional",
+    "active": true,
+    "expiresAt": "2026-12-31T23:59:59Z",
+    "features": ["all_access", "premium_support"]
+  },
+  {
+    "key": "SOHO-TRIAL-1234",
+    "owner": "Trial Account",
+    "type": "trial",
+    "active": true,
+    "expiresAt": "2024-05-31T23:59:59Z",
+    "features": ["limited_access"]
+  }
+]

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soho License Verification Service</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <div class="glass-container">
+        <header>
+            <div class="logo">SOHO<span>License</span></div>
+            <nav>
+                <span class="status-badge" id="status-badge">Service Online</span>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>License Verification <span>Service</span></h1>
+                <p>Secure, fast, and reliable license validation for Soho applications.</p>
+            </section>
+
+            <section class="test-area">
+                <div class="card">
+                    <h3>Verify License</h3>
+                    <div class="input-group">
+                        <input type="text" id="license-input" placeholder="Enter License Key (e.g. SOHO-PRO-2024-XXXX)">
+                        <button id="verify-btn">Verify Now</button>
+                    </div>
+                    <div id="result-display" class="result-display hidden">
+                        <!-- Results injected here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-info">
+                <p>&copy; 2026 Soho Inc. Secure Licensing Infrastructure.</p>
+            </div>
+            <div class="api-link">
+                <a href="/health">Health API</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
